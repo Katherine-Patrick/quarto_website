@@ -1,0 +1,7 @@
+---
+title: "Katherine's Resume"
+---
+
+{{< pdf files/Resume.pdf width=100% height=800 >}}
+
+
